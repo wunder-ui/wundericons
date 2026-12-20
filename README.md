@@ -39,7 +39,7 @@ import { SearchIcon } from "@wunderui/icons"
 **Let your AI tool add icons.** The MCP server works with Claude, Cursor and other tools. For Claude Code:
 
 ```sh
-claude mcp add wundericons -- npx -y @wunderui/icons-mcp
+claude mcp add wundericons "--" npx -y @wunderui/icons-mcp
 ```
 
 [Setup for the other tools](https://wundericons.com/icons/docs/mcp)
