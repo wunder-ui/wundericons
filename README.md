@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://wundericons.vercel.app"><img src="assets/banner.png" alt="WunderIcons: one icon set, eight looks" width="100%"></a>
+  <a href="https://wundericons.com"><img src="assets/banner.png" alt="WunderIcons: one icon set, eight looks" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://wundericons.vercel.app">Website</a> ·
-  <a href="https://wundericons.vercel.app/icons/app">Browse icons</a> ·
-  <a href="https://wundericons.vercel.app/icons/docs">Docs</a> ·
-  <a href="https://wundericons.vercel.app/icons#pricing">Pricing</a>
+  <a href="https://wundericons.com">Website</a> ·
+  <a href="https://wundericons.com/icons/app">Browse icons</a> ·
+  <a href="https://wundericons.com/icons/docs">Docs</a> ·
+  <a href="https://wundericons.com/icons#pricing">Pricing</a>
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 
 ## Use an icon
 
-**Copy the code.** Open an icon in the [icon browser](https://wundericons.vercel.app/icons/app), set color, size and line width, and copy it as SVG or as a component for React, Vue, Svelte, Angular, React Native or Flutter.
+**Copy the code.** Open an icon in the [icon browser](https://wundericons.com/icons/app), set color, size and line width, and copy it as SVG or as a component for React, Vue, Svelte, Angular, React Native or Flutter.
 
 **Take the file.** Every icon is one SVG in [`svg/`](svg), sorted by category:
 
@@ -76,7 +76,7 @@ Next to a label, hide the icon from screen readers with `aria-hidden="true"`. An
 
 ## Seven more looks
 
-The icons here are Rounded stroke. [WunderIcons Pro](https://wundericons.vercel.app/icons#pricing) has every icon in seven more looks: Rounded in bold, twotone and duotone, and Sharp in stroke, bold, twotone and duotone. That is 50,464 icons in total, paid once. They are not part of this repository.
+The icons here are Rounded stroke. [WunderIcons Pro](https://wundericons.com/icons#pricing) has every icon in seven more looks: Rounded in bold, twotone and duotone, and Sharp in stroke, bold, twotone and duotone. That is 50,464 icons in total, paid once. They are not part of this repository.
 
 ## Feedback
 
