@@ -13,6 +13,7 @@
   <img alt="MIT license" src="https://img.shields.io/badge/license-MIT-555CF3">
   <img alt="6,308 icons" src="https://img.shields.io/badge/icons-6%2C308-555CF3">
   <img alt="24 px grid" src="https://img.shields.io/badge/grid-24%20px-555CF3">
+  <a href="https://www.npmjs.com/package/@wunderui/icons"><img alt="npm version" src="https://img.shields.io/npm/v/@wunderui/icons?label=npm&color=555CF3"></a>
 </p>
 
 # WunderIcons
@@ -22,6 +23,26 @@
 ## Use an icon
 
 **Copy the code.** Open an icon in the [icon browser](https://wundericons.com/icons/app), set color, size and line width, and copy it as SVG or as a component for React, Vue, Svelte, Angular, React Native or Flutter.
+
+**Install the React package.** Your app loads only the icons you import:
+
+```sh
+npm install @wunderui/icons
+```
+
+```tsx
+import { SearchIcon } from "@wunderui/icons"
+
+<SearchIcon size={20} />
+```
+
+**Let your AI tool add icons.** The MCP server works with Claude, Cursor and other tools. For Claude Code:
+
+```sh
+claude mcp add wundericons -- npx -y @wunderui/icons-mcp
+```
+
+[Setup for the other tools](https://wundericons.com/icons/docs/mcp)
 
 **Take the file.** Every icon is one SVG in [`svg/`](svg), sorted by category:
 
